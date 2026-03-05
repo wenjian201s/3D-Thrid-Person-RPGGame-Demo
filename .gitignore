@@ -1,0 +1,67 @@
+# Windows (PowerShell)
+@"
+# Unity 核心忽略
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Packages/Manifest.json.meta
+ProjectSettings/ProjectVersion.txt.meta
+ProjectSettings/GraphicsSettings.asset.meta
+
+# 构建产物
+Build/
+Builds/
+
+# 其他缓存
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.dll.meta
+*.so.meta
+*.dylib.meta
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
+
+# macOS/Linux
+cat > .gitignore << EOF
+# Unity 核心忽略
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Packages/Manifest.json.meta
+ProjectSettings/ProjectVersion.txt.meta
+ProjectSettings/GraphicsSettings.asset.meta
+
+# 构建产物
+Build/
+Builds/
+
+# 其他缓存
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.dll.meta
+*.so.meta
+*.dylib.meta
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.DS_Store
+EOF
